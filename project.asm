@@ -1,7 +1,5 @@
 ; COAL Project Phase 1
-; Muhammad Moosa (24L-0561)
-; Muhammad Aqib (24L-0830)
-; Muhammad Ibrahim (24L-0713)
+
 
 [org 0x0100]
 
